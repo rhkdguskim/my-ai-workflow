@@ -203,6 +203,15 @@ Breaking changes are detected by an external tool set in `workflow.json` under `
 | `aiwf-baseline` | extract the specs of an existing app from its code into a baseline change |
 | `aiwf-review` | review a change's code against its own requirements, scenarios and contracts, fix serious findings |
 
+Bundled third-party skills, copied unchanged (sources in `THIRD_PARTY_NOTICES.md`):
+
+| Skill | Use |
+|---|---|
+| `grill-me` | interview the user relentlessly to sharpen a plan or design |
+| `eli5` | explain a topic like to a 5-year-old, as a picture-heavy HTML page |
+| `asd-ste100` | rewrite English into ASD-STE100 Simplified Technical English so agents cannot misread it |
+| `visual-explainer` | render diagrams, diff or plan reviews, slides and tables as self-contained HTML |
+
 ## Staying compatible with OpenSpec
 
 - `src/openspec-adapter.mjs` is the only module that knows OpenSpec's CLI and file format.

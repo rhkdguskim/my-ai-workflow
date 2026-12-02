@@ -1,6 +1,6 @@
 {
   "name": "my-ai-workflow",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Spec-driven team workflow on top of OpenSpec: phase/app/capability specs, Gherkin test scenarios, OpenAPI/AsyncAPI contracts, traceability and anti-slop checks.",
   "author": {
     "name": "rhkdguskim"

@@ -1,6 +1,6 @@
 {
   "name": "my-ai-workflow",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Team spec workflow on top of OpenSpec: phase/app/capability layout, Gherkin test scenarios, OpenAPI/AsyncAPI contracts, traceability and anti-slop checks.",
   "type": "module",
   "license": "MIT",

@@ -206,6 +206,15 @@ aiwf init --lang ko
 | `aiwf-baseline` | 기존 앱의 코드에서 스펙을 추출해 baseline 변경으로 작성 |
 | `aiwf-review` | 변경의 코드를 그 변경의 요구사항 · 시나리오 · 계약과 대조하고 심각한 지적을 고침 |
 
+함께 번들한 외부 스킬(원본 그대로 복사, 출처는 `THIRD_PARTY_NOTICES.md`):
+
+| 스킬 | 용도 |
+|---|---|
+| `grill-me` | 계획이나 설계가 명확해질 때까지 사용자에게 집요하게 질문 |
+| `eli5` | 주제를 다섯 살 아이에게 하듯 그림 위주의 HTML 페이지로 설명 |
+| `asd-ste100` | 영어 문장을 ASD-STE100 Simplified Technical English로 고쳐 에이전트가 오해하지 않게 함 |
+| `visual-explainer` | 다이어그램, diff · 계획 리뷰, 슬라이드, 표를 독립 HTML로 생성 |
+
 ## OpenSpec 업데이트 대응
 
 - OpenSpec의 CLI와 파일 형식을 아는 모듈은 `src/openspec-adapter.mjs` 하나다.
